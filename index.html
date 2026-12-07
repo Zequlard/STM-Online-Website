@@ -200,21 +200,30 @@
         <header class="sec-head">
           <p class="kicker">05 · CHESTS &amp; POTIONS</p>
           <h2>寶箱裡的 12 種怪藥水</h2>
-          <p>走到寶箱旁就會打開：小寶箱無敵 5 秒、大寶箱無敵 10 秒，各蹦出一瓶藥水。一次只能帶一瓶，被打倒會掉在原地——電腦對手也會撿、也會喝。</p>
+          <p>約八成的房屋藏著寶箱，走到旁邊就會打開。每個寶箱蹦出一瓶藥水，還送你幾秒無敵。</p>
         </header>
+        <div class="chests">
+          <div class="chest" style="--c:#ffc531"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 21v15a3 3 0 0 0 3 3h28a3 3 0 0 0 3-3V21z" fill="currentColor" fill-opacity=".22" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M7 21v-4a8 8 0 0 1 8-8h18a8 8 0 0 1 8 8v4z" fill="currentColor" fill-opacity=".5" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><rect x="20" y="17" width="8" height="10" rx="2.5" fill="#0e1622" stroke="currentColor" stroke-width="2.5"/></svg><div><h3>小寶箱</h3><p>無敵 <b>5</b> 秒 ＋ 1 瓶藥水</p></div></div>
+          <div class="chest big" style="--c:#ff8a3d"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 21v15a3 3 0 0 0 3 3h28a3 3 0 0 0 3-3V21z" fill="currentColor" fill-opacity=".22" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M7 21v-4a8 8 0 0 1 8-8h18a8 8 0 0 1 8 8v4z" fill="currentColor" fill-opacity=".5" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><rect x="20" y="17" width="8" height="10" rx="2.5" fill="#0e1622" stroke="currentColor" stroke-width="2.5"/></svg><div><h3>大寶箱</h3><p>無敵 <b>10</b> 秒 ＋ 1 瓶藥水</p></div></div>
+          <ul class="notes">
+            <li>無敵時全身發金光：不受傷，也不被控制</li>
+            <li>藥水一次只能帶一瓶，被打倒會掉在原地</li>
+            <li>電腦對手也會撿、也會喝，效果一樣</li>
+          </ul>
+        </div>
         <ul class="potions">
-          <li style="--c:#4c8dff"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg><div><h3>縮小藥<small>5 秒</small></h3><p>身體變小，攻擊速度 ×2</p></div></li>
-          <li style="--c:#2ee6a6"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg><div><h3>彈簧藥<small>8 秒</small></h3><p>變成彈力球，撞牆加速、撞人彈飛</p></div></li>
-          <li style="--c:#c9d3ea"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg><div><h3>幽靈藥<small>8 秒</small></h3><p>隱形，還能穿牆；一出手就解除</p></div></li>
-          <li style="--c:#ff8a3d"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg><div><h3>巨人藥<small>6 秒</small></h3><p>體型 ×3，技能不用冷卻</p></div></li>
-          <li style="--c:#a6d94a"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg><div><h3>放屁藥<small>10 秒</small></h3><p>走過留下屁雲，踩到的人被噴上天</p></div></li>
-          <li style="--c:#d99a4a"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg><div><h3>地震藥<small>6 秒</small></h3><p>每次攻擊都把附近的人震起來</p></div></li>
-          <li style="--c:#6fd6ff"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg><div><h3>回音藥<small>5 秒</small></h3><p>攻擊和技能 0.2 秒後自動再放一次</p></div></li>
-          <li style="--c:#ffc531"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg><div><h3>雞藥<small>5 秒</small></h3><p>打中的人變成雞</p></div></li>
-          <li style="--c:#ff6b6b"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg><div><h3>大聲公藥<small>8 秒</small></h3><p>攻擊時吼出衝擊波，自己也往後飛</p></div></li>
-          <li style="--c:#b46bff"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg><div><h3>分裂藥<small>6 秒</small></h3><p>三個小隻的自己一起打</p></div></li>
-          <li style="--c:#7a5cff"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg><div><h3>黑洞藥<small>3 秒</small></h3><p>把人吸過來，再一次彈開</p></div></li>
-          <li style="--c:#ff7a3d"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg><div><h3>隕石藥<small>6 秒</small></h3><p>天上掉隕石砸人，就是不砸你</p></div></li>
+          <li style="--c:#4c8dff"><div class="top"><span class="flask"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg></span><small>5 秒</small></div><h3>縮小藥</h3><p>身體變小，攻擊速度 ×2</p></li>
+          <li style="--c:#2ee6a6"><div class="top"><span class="flask"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg></span><small>8 秒</small></div><h3>彈簧藥</h3><p>變成彈力球，撞牆加速、撞人彈飛</p></li>
+          <li style="--c:#c9d3ea"><div class="top"><span class="flask"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg></span><small>8 秒</small></div><h3>幽靈藥</h3><p>隱形，還能穿牆；一出手就解除</p></li>
+          <li style="--c:#ff8a3d"><div class="top"><span class="flask"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg></span><small>6 秒</small></div><h3>巨人藥</h3><p>體型 ×3，技能不用冷卻</p></li>
+          <li style="--c:#a6d94a"><div class="top"><span class="flask"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg></span><small>10 秒</small></div><h3>放屁藥</h3><p>走過留下屁雲，踩到的人被噴上天</p></li>
+          <li style="--c:#d99a4a"><div class="top"><span class="flask"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg></span><small>6 秒</small></div><h3>地震藥</h3><p>每次攻擊都把附近的人震起來</p></li>
+          <li style="--c:#6fd6ff"><div class="top"><span class="flask"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg></span><small>5 秒</small></div><h3>回音藥</h3><p>攻擊和技能 0.2 秒後自動再放一次</p></li>
+          <li style="--c:#ffc531"><div class="top"><span class="flask"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg></span><small>5 秒</small></div><h3>雞藥</h3><p>打中的人變成雞</p></li>
+          <li style="--c:#ff6b6b"><div class="top"><span class="flask"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg></span><small>8 秒</small></div><h3>大聲公藥</h3><p>攻擊時吼出衝擊波，自己也往後飛</p></li>
+          <li style="--c:#b46bff"><div class="top"><span class="flask"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg></span><small>6 秒</small></div><h3>分裂藥</h3><p>三個小隻的自己一起打</p></li>
+          <li style="--c:#7a5cff"><div class="top"><span class="flask"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg></span><small>3 秒</small></div><h3>黑洞藥</h3><p>把人吸過來，再一次彈開</p></li>
+          <li style="--c:#ff7a3d"><div class="top"><span class="flask"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v2.5l-1 1V12l6.2 10.4A3.7 3.7 0 0 1 21 28H11a3.7 3.7 0 0 1-3.2-5.6L14 12V7.5l-1-1V4z" fill="rgba(255,255,255,.08)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11.3 19h9.4l3 5a2 2 0 0 1-1.8 3H10.1a2 2 0 0 1-1.8-3l3-5z" fill="currentColor"/></svg></span><small>6 秒</small></div><h3>隕石藥</h3><p>天上掉隕石砸人，就是不砸你</p></li>
         </ul>
       </div>
     </section>
@@ -230,33 +239,43 @@
 
         <div class="modes">
           <article style="--c:var(--s)">
+            <span class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></span>
             <h3>單人混戰</h3>
-            <p>你對上最多 49 個電腦對手，所有人各自為戰。有簡單、普通、困難三種難度，不需要登入，也不需要網路。</p>
+            <p>所有人各自為戰，活到最後的人獲勝。沒有網路也能玩。</p>
+            <ul class="tags"><li>最多 49 個電腦對手</li><li>三種難度</li><li>不需登入</li></ul>
           </article>
           <article style="--c:var(--t)">
+            <span class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span>
             <h3>線上對戰</h3>
-            <p>連上伺服器，加入別人的房間或自己開一間，混戰、組隊戰都可以。斷線時會自動連回原本那一場。需要先以 Apple 或 Google 登入。</p>
+            <p>連上伺服器，加入別人的房間，或自己開一間和各地的玩家對戰。</p>
+            <ul class="tags"><li>混戰／組隊戰</li><li>斷線自動連回</li><li>需 Apple 或 Google 登入</li></ul>
           </article>
           <article style="--c:var(--m)">
+            <span class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9.5a14 14 0 0 1 19 0M6 13a9 9 0 0 1 12 0M9.5 16.5a4 4 0 0 1 5 0"/><circle cx="12" cy="19.5" r=".8"/></svg></span>
             <h3>區域連線</h3>
-            <p>同一個 Wi‑Fi 下，一人建立房間、其他人加入就能開打，不需要網際網路。</p>
+            <p>一人建立房間、其他人加入就能開打，適合和身邊的朋友一起玩。</p>
+            <ul class="tags"><li>同一個 Wi‑Fi</li><li>不需網際網路</li><li>不需登入</li></ul>
           </article>
         </div>
 
         <div class="team">
-          <div>
+          <div style="--c:var(--t)">
+            <span class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16.5" cy="9" r="3"/><path d="M2.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5M14 14.200c3.5-.7 7.5 1 7.5 4.8"/></svg></span>
             <h3>組隊戰</h3>
             <p>房主選 Solo、Duo 或 Squad（每隊 1、2、4 人），每個人在房間裡自己選隊伍，合計最多 50 人。擊敗所有其他隊伍就獲勝。</p>
           </div>
-          <div>
+          <div style="--c:#ff6b6b">
+            <span class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/><path d="M12 9.5v4M10 11.5h4"/></svg></span>
             <h3>倒地與救援</h3>
             <p>還有隊友站著時，被打倒會先倒地，只能慢慢爬。隊友站到你身上 5 秒就能把你救起來；救人的人被攻擊會中斷。</p>
           </div>
-          <div>
+          <div style="--c:var(--zone)">
+            <span class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/></svg></span>
             <h3>新手訓練</h3>
             <p>六堂可以實際操作的小課，從克制關係、切換職業教到救起隊友。對手是不會還手的假人。</p>
           </div>
-          <div>
+          <div style="--c:var(--m)">
+            <span class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 5.4 5.8.5-4.4 3.8 1.4 5.700L12 15.3 7 18.4l1.4-5.700L4 8.900l5.8-.5L12 3z"/></svg></span>
             <h3>造型不影響強弱</h3>
             <p>人物裝飾、頭飾、背包、降落傘、噴漆、表情與擊殺特效全部只影響外觀。金幣打對戰就能賺，沒有廣告。</p>
           </div>
