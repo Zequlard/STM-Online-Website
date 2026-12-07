@@ -294,7 +294,7 @@ body.home {
   background: var(--accent);
   color: var(--ink);
 }
-.doc-card h2 {
+.doc-card h2, .doc-card h3 {
   margin: 16px 0 6px;
   font: 800 22px/1.25 var(--font-display);
   letter-spacing: .02em;
@@ -715,7 +715,7 @@ body.home {
   .hero .lede { font-size: 17px; }
   .doc-cards { grid-template-columns: minmax(0, 1fr); }
   .doc-card { flex-direction: row; flex-wrap: wrap; align-items: center; column-gap: 14px; }
-  .doc-card h2 { flex: 1; margin: 0; }
+  .doc-card h2, .doc-card h3 { flex: 1; margin: 0; }
   .doc-card p { flex-basis: 100%; margin-top: 12px; }
   .doc-card .go { flex-basis: 100%; margin-top: 14px; }
 
@@ -780,4 +780,310 @@ body.home {
   .prose h2 { break-after: avoid; font-size: 14pt; }
   .num { border: 1px solid #000; background: none; color: #000; box-shadow: none !important; }
   .mail { background: none; color: #000; box-shadow: none; padding: 0; }
+}
+
+/* ───────────── 首頁：玩法介紹 ───────────── */
+
+.home .hero { flex: none; min-height: min(780px, calc(100svh - 66px)); }
+.home h2, .home h3, .sec-head p { text-wrap: balance; }
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 30px;
+  margin: 30px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.stats li { display: flex; align-items: baseline; gap: 8px; }
+.stats b { font: 900 38px/1 var(--font-display); letter-spacing: -.02em; }
+.stats li:nth-child(1) b { color: var(--zone); }
+.stats li:nth-child(2) b { color: var(--s); }
+.stats li:nth-child(3) b { color: var(--t); }
+.stats li:nth-child(4) b { color: var(--m); }
+.stats span { font-size: 14.5px; color: var(--on-ink-soft); }
+
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 32px 0 0; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 22px;
+  border-radius: 99px;
+  background: var(--zone);
+  color: var(--ink);
+  font: 800 16px/1 var(--font-display);
+  text-decoration: none;
+  box-shadow: 0 5px 0 #17a877;
+  transition: transform .15s var(--ease), box-shadow .15s var(--ease);
+}
+.btn .ico { width: 18px; height: 18px; transform: rotate(90deg); }
+.btn:hover { transform: translateY(2px); box-shadow: 0 3px 0 #17a877; }
+.btn.ghost {
+  background: transparent;
+  color: var(--on-ink);
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .22);
+}
+.btn.ghost:hover { transform: none; box-shadow: inset 0 0 0 1.5px var(--on-ink); }
+
+.sec { padding: 96px 0; background: var(--paper); color: var(--text); }
+.sec.alt { background: var(--paper-2); }
+.sec.dark { background: var(--ink-2); color: var(--on-ink); }
+.sec.ink { background: var(--ink); color: var(--on-ink); padding: 84px 0 96px; }
+
+.sec-head { max-width: 680px; margin-bottom: 44px; }
+.kicker {
+  margin: 0 0 14px;
+  font: 700 12.5px/1 var(--font-mono);
+  letter-spacing: .26em;
+  color: var(--text-soft);
+}
+.dark .kicker, .ink .kicker { color: var(--zone); }
+.sec-head h2 {
+  margin: 0;
+  font: 900 clamp(30px, 4.6vw, 44px)/1.2 var(--font-display);
+  letter-spacing: .01em;
+}
+.sec-head h2 + p { margin: 16px 0 0; font-size: 17.5px; line-height: 1.8; color: var(--text-soft); }
+.dark .sec-head h2 + p { color: var(--on-ink-soft); }
+
+/* 三角克制 */
+.counter {
+  display: grid;
+  grid-template-columns: minmax(0, 380px) minmax(0, 1fr);
+  align-items: center;
+  gap: 56px;
+}
+.counter-fig {
+  width: 100%;
+  height: auto;
+  padding: 26px;
+  border-radius: 32px;
+  background: var(--ink);
+  box-shadow: 10px 10px 0 var(--rule);
+}
+.counter-list { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.counter-list li {
+  --c: var(--t);
+  padding: 20px 24px;
+  border: 1px solid var(--rule);
+  border-left: 7px solid var(--c);
+  border-radius: 18px;
+  background: var(--card);
+}
+.counter-list .s { --c: var(--s); }
+.counter-list .m { --c: var(--m); }
+.counter-list h3 { margin: 0 0 4px; font: 900 23px/1.3 var(--font-display); letter-spacing: .08em; }
+.counter-list p { margin: 0; font-size: 16px; line-height: 1.7; color: var(--text-soft); }
+
+/* 職業卡 */
+.roles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.role {
+  --c: var(--t);
+  display: flex;
+  flex-direction: column;
+  padding: 26px 24px 22px;
+  border-radius: 26px;
+  background: var(--ink);
+  color: var(--on-ink);
+  box-shadow: 0 7px 0 var(--c);
+}
+.role.s { --c: var(--s); }
+.role.m { --c: var(--m); }
+.role header { display: flex; align-items: center; gap: 16px; }
+.token {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: var(--c);
+  color: var(--ink);
+  font: 900 31px/1 var(--font-display);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--c) 28%, transparent);
+}
+.role h3 { margin: 0; font: 900 27px/1.2 var(--font-display); letter-spacing: .04em; }
+.role header p { margin: 3px 0 0; font-size: 14.5px; line-height: 1.5; color: var(--on-ink-soft); }
+.role dl { flex: 1; margin: 22px 0 0; }
+.role dl div { padding: 13px 0; border-top: 1px solid rgba(255, 255, 255, .1); }
+.role dt { font: 800 14px/1.4 var(--font-display); letter-spacing: .08em; color: var(--c); }
+.role dd { margin: 3px 0 0; font-size: 15px; line-height: 1.7; color: var(--on-ink); }
+.vs { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+.vs span {
+  padding: 5px 13px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, .07);
+  font: 600 13.5px/1.5 var(--font-display);
+  color: var(--on-ink-soft);
+}
+.vs b { font-weight: 800; }
+.vs .s { color: var(--s); }
+.vs .t { color: var(--t); }
+.vs .m { color: var(--m); }
+
+.pad {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 40px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.pad li {
+  padding: 9px 16px;
+  border: 1px solid var(--rule);
+  border-radius: 99px;
+  background: var(--card);
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+.pad b { margin-right: 7px; font-weight: 800; color: var(--text); }
+
+/* 一局流程 */
+.flow {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: flow;
+}
+.flow li { position: relative; padding-top: 30px; }
+.flow li::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: 0;
+  right: -20px;
+  height: 3px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, .13);
+}
+.flow li:last-child::before { right: 0; }
+.flow li::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: var(--zone);
+  box-shadow: 0 0 0 5px rgba(46, 230, 166, .2);
+}
+.flow li:nth-child(2)::after { background: var(--s); box-shadow: 0 0 0 5px rgba(255, 138, 61, .2); }
+.flow li:nth-child(3)::after { background: var(--t); box-shadow: 0 0 0 5px rgba(76, 141, 255, .2); }
+.flow li:nth-child(4)::after { background: var(--m); box-shadow: 0 0 0 5px rgba(180, 107, 255, .2); }
+.step { font: 700 13px/1 var(--font-mono); letter-spacing: .14em; color: var(--on-ink-soft); }
+.flow h3 { margin: 10px 0 8px; font: 900 25px/1.25 var(--font-display); letter-spacing: .03em; }
+.flow p { margin: 0; padding-right: 8px; font-size: 15.5px; line-height: 1.75; color: var(--on-ink-soft); }
+
+/* 地形 */
+.terrain {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.terrain li {
+  padding: 22px;
+  border: 1px solid var(--rule);
+  border-radius: 22px;
+  background: var(--card);
+}
+.terrain .tile {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 15px;
+  background: var(--ink);
+  color: var(--c);
+}
+.terrain h3 { margin: 16px 0 6px; font: 800 20px/1.3 var(--font-display); }
+.terrain p { margin: 0; font-size: 15px; line-height: 1.7; color: var(--text-soft); }
+
+/* 藥水 */
+.potions {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.potions li {
+  display: flex;
+  gap: 12px;
+  padding: 16px 16px 16px 12px;
+  border: 1px solid rgba(255, 255, 255, .09);
+  border-radius: 18px;
+  background: rgba(14, 22, 34, .55);
+}
+.potions svg { flex: none; width: 34px; height: 34px; color: var(--c); }
+.potions h3 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 2px 0 4px;
+  font: 800 17px/1.3 var(--font-display);
+}
+.potions small { font: 600 12px/1 var(--font-mono); color: var(--c); white-space: nowrap; }
+.potions div { flex: 1; min-width: 0; }
+.potions p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--on-ink-soft); }
+
+/* 模式 */
+.modes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.modes article {
+  padding: 24px;
+  border: 1px solid var(--rule);
+  border-top: 7px solid var(--c);
+  border-radius: 22px;
+  background: var(--card);
+}
+.modes h3 { margin: 0 0 8px; font: 900 23px/1.3 var(--font-display); letter-spacing: .03em; }
+.modes p, .team p { margin: 0; font-size: 15.5px; line-height: 1.75; color: var(--text-soft); }
+.team {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px 48px;
+  margin-top: 48px;
+  padding-top: 40px;
+  border-top: 1px solid var(--rule);
+}
+.team h3 { margin: 0 0 6px; font: 800 19px/1.3 var(--font-display); }
+
+.sec.ink .sec-head { margin-bottom: 0; }
+.sec.ink .doc-cards { max-width: 760px; }
+
+@media (max-width: 900px) {
+  .home .hero { min-height: 0; }
+  .sec { padding: 72px 0; }
+  .counter { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .counter-fig { max-width: 340px; margin-inline: auto; }
+  .roles, .modes { grid-template-columns: minmax(0, 1fr); }
+  .flow, .terrain, .potions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .flow { gap: 36px 20px; }
+  .flow li:nth-child(2)::before { right: 0; }
+}
+
+@media (max-width: 640px) {
+  .nav-play { display: none; }
+  .stats { gap: 10px 22px; }
+  .stats b { font-size: 32px; }
+  .sec { padding: 60px 0; }
+  .sec-head { margin-bottom: 32px; }
+  .sec-head h2 + p { font-size: 16.5px; }
+  .counter-fig { padding: 18px; box-shadow: 7px 7px 0 var(--rule); }
+  .terrain, .potions, .team { grid-template-columns: minmax(0, 1fr); }
+  .terrain li { display: grid; grid-template-columns: 48px 1fr; column-gap: 16px; padding: 18px; }
+  .terrain .tile { grid-row: span 2; }
+  .terrain h3 { margin: 0 0 4px; }
+  .team { gap: 24px; margin-top: 36px; padding-top: 32px; }
 }
